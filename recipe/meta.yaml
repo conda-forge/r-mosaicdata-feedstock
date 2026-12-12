@@ -3,7 +3,7 @@
 
 package:
   name: r-mosaicdata
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
 
 build:
   noarch: generic
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
